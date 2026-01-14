@@ -45,11 +45,6 @@ module.exports = User;
 ````
 In this example, we first import the mongoose library and define a schema for the User model. The schema defines the structure of a user document, including fields like username, email, password, and createdAt. We also specify the data types and validation rules for each field.
 
-Get Android & Node js’s stories in your inbox
-Join Medium for free to get updates from this writer.
-
-Enter your email
-Subscribe
 Next, we create the User model using mongoose.model, and we export it so that it can be used in other parts of your Node.js application.
 
 5. In your application’s main file (e.g., app.js), you can import and use the User model like this:
